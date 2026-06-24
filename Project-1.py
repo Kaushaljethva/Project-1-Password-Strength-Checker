@@ -19,9 +19,9 @@ if symboal:
 
 
 if score<=2:
-    print("Password is Weak ")
+    print(password , "<-- Password is Weak ")
 
 elif score==3:
-    print("Password is Medium ")
+    print(password ,"<-- Password is Medium ")
 else:
-    print("Password is Strong ")
+    print(password ,"<-- Password is Strong ")
